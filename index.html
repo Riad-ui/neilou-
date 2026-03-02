@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Pour Neila ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 100px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+        }
+
+        p:nth-of-type(1) { animation-delay: 1s; }
+        p:nth-of-type(2) { animation-delay: 3s; }
+        p:nth-of-type(3) { animation-delay: 5s; }
+        p:nth-of-type(4) { animation-delay: 7s; }
+        p:nth-of-type(5) { animation-delay: 9s; }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        button {
+            background-color: white;
+            color: #ff4f81;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-top: 40px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ffe3ec;
+        }
+
+        .final-message {
+            display: none;
+            margin-top: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Pour Neila ❤️</h1>
+
+    <p>
+        Même avec la distance… même avec nos disputes…  
+        il n’y a pas un seul jour où je ne pense pas à toi.
+    </p>
+
+    <p>
+        On ne s’est peut-être jamais vus en vrai,  
+        mais ce que je ressens pour toi est bien réel.
+    </p>
+
+    <p>
+        J’aime ta façon de parler,  
+        j’aime ta présence,  
+        j’aime ce que tu me fais ressentir.
+    </p>
+
+    <p>
+        Oui, on s’embrouille parfois.  
+        Oui, c’est compliqué.  
+        Mais malgré tout… je te choisis.
+    </p>
+
+    <p>
+        Parce que je ne t’aime pas un peu.  
+        Je t’aime vraiment. Fort. Sincèrement.
+    </p>
+
+    <button onclick="showMessage()">Clique ici ❤️</button>
+
+    <div class="final-message" id="message">
+        Neila…  
+        Peu importe la distance,  
+        peu importe les obstacles…  
+        je veux continuer avec toi.  
+        Parce que c’est toi que je veux. ❤️
+    </div>
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
